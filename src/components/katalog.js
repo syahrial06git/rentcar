@@ -59,7 +59,7 @@ const cars = [
     seats: "7",
     type: "Executive",
     transmission: "AT/MT",
-    fuel: "Diesel",
+    fuel: "Bensin",
   },
   {
     name: "Innova Zenix",
