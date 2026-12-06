@@ -10,7 +10,7 @@ const config = {
   	extend: {
   		fontFamily: {
   			primary: [
-  				'Poppins',
+  				'var(--font-poppins)',
   				'sans-serif'
   			]
   		},
